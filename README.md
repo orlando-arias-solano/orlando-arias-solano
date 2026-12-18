@@ -11,16 +11,16 @@ html
 
   <br>
 
-  <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=30&duration=2500&pause=900&color=58A6FF&center=true&vCenter=true&width=850&height=70&lines=%3E+Orlando+Arias+Solano_;%3E+Systems+Engineering+Student_;%3E+SQL+%26+Databases_;%3E+Data+%26+Business+Intelligence_;%3E+IT+Support+%26+Infrastructure_"
-    alt="Typing animation"
-  />
-
-  <br>
+  <h1>Orlando Arias Solano</h1>
 
   <p>
     <strong>Systems Engineering Student • Costa Rica 🇨🇷</strong>
   </p>
+
+  <img
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=27&duration=2500&pause=900&color=58A6FF&center=true&vCenter=true&width=850&height=70&lines=%3E+SQL+%26+Databases_;%3E+Data+%26+Business+Intelligence_;%3E+IT+Support+%26+Infrastructure_;%3E+Systems+%26+Technology_"
+    alt="Typing animation"
+  />
 
   <p>
     Exploring the intersection of
@@ -123,7 +123,6 @@ IT Support / Help Desk<br>
 Hardware & Software<br>
 Windows Systems<br>
 Networking Fundamentals<br>
-Linux Fundamentals<br>
 Cybersecurity Fundamentals
 </p>
 
@@ -204,8 +203,15 @@ Cybersecurity Fundamentals
 <div align="center">
 
   <img
-    src="https://skillicons.dev/icons?i=git,github,linux,vscode&theme=dark"
-    alt="Tools"
+    src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark"
+    alt="Development tools"
+  />
+
+  <br><br>
+
+  <img
+    src="https://img.shields.io/badge/MySQL%20Workbench-4479A1?style=for-the-badge&logo=mysql&logoColor=white"
+    alt="MySQL Workbench"
   />
 
 </div>
@@ -215,11 +221,9 @@ Cybersecurity Fundamentals
   &nbsp;
   <code>GitHub</code>
   &nbsp;
-  <code>Windows</code>
-  &nbsp;
-  <code>Linux</code>
-  &nbsp;
   <code>VS Code</code>
+  &nbsp;
+  <code>MySQL Workbench</code>
 </p>
 
 
@@ -262,30 +266,30 @@ Educational system focused on ticket classification and prioritization.
 <br>
 
 
-<h3>🛒 Sistema Minisúper</h3>
+<h3>⚙️ GitHub Projects → Codex Automation</h3>
 
 <blockquote>
-Personal project focused on designing a complete sales, inventory and data management system.
+Personal automation project designed to connect GitHub Projects workflows with Codex and streamline task management during software development.
 </blockquote>
 
-<strong>Areas</strong>
+<strong>Tools & Concepts</strong>
 
 <p>
-<code>SQL</code> •
-<code>Databases</code> •
-<code>Inventory</code> •
-<code>Sales</code> •
-<code>Data Analysis</code>
+<code>GitHub Projects</code> •
+<code>GitHub</code> •
+<code>Codex</code> •
+<code>Automation</code>
 </p>
 
-<strong>Planned modules</strong>
+<strong>Technical focus</strong>
 
 <ul>
-  <li>Sales</li>
-  <li>Inventory</li>
-  <li>Stock management</li>
-  <li>Database design</li>
-  <li>Reports and analytics</li>
+  <li>Workflow automation</li>
+  <li>GitHub Projects task management</li>
+  <li>Task status monitoring</li>
+  <li>Automated Codex workflow creation</li>
+  <li>Duplicate task prevention</li>
+  <li>Local development workflow integration</li>
 </ul>
 
 <p>🚧 <strong>Status:</strong> In development</p>
@@ -387,16 +391,22 @@ IT Support • Help Desk • Technical Support • Systems • Networking
   📡 Connect With Me
 </h2>
 
-<div align="center">
+<table align="center">
+<tr>
 
-<a href="TU_LINK_DE_LINKEDIN">
+<td align="center" width="180">
+
+<a href="https://www.linkedin.com/in/orlando-arias-solano-a5366a305">
   <img
     src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"
     alt="LinkedIn"
   />
 </a>
 
-&nbsp;
+</td>
+
+
+<td align="center" width="180">
 
 <a href="mailto:orlandoariassolano2006@gmail.com">
   <img
@@ -405,7 +415,10 @@ IT Support • Help Desk • Technical Support • Systems • Networking
   />
 </a>
 
-&nbsp;
+</td>
+
+
+<td align="center" width="180">
 
 <a href="https://github.com/orlando-arias-solano">
   <img
@@ -414,7 +427,10 @@ IT Support • Help Desk • Technical Support • Systems • Networking
   />
 </a>
 
-</div>
+</td>
+
+</tr>
+</table>
 
 
 <br>
