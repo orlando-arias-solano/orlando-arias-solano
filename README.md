@@ -13,15 +13,15 @@ html
 
   <h1>Orlando Arias Solano</h1>
 
-  <p>
-    <strong>Systems Engineering Student • Costa Rica 🇨🇷</strong>
-  </p>
-
   <img
     src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=27&duration=2500&pause=900&color=58A6FF&center=true&vCenter=true&width=850&height=70&lines=%3E+SQL+%26+Databases_;%3E+Data+%26+Business+Intelligence_;%3E+IT+Support+%26+Infrastructure_;%3E+Systems+%26+Technology_"
     alt="Typing animation"
   />
 
+
+  <p>
+    <strong>Systems Engineering Student • Costa Rica 🇨🇷</strong>
+  </p>
   <p>
     Exploring the intersection of
     <strong>Data, Databases, IT Support and Infrastructure</strong>
