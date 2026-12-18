@@ -272,11 +272,12 @@ Educational system focused on ticket classification and prioritization.
 Personal automation project designed to connect GitHub Projects workflows with Codex and streamline task management during software development.
 </blockquote>
 
-<strong>Tools & Concepts</strong>
+<strong>Technologies & Tools</strong>
 
 <p>
+<code>Python</code> •
 <code>GitHub Projects</code> •
-<code>GitHub</code> •
+<code>GitHub API</code> •
 <code>Codex</code> •
 <code>Automation</code>
 </p>
