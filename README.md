@@ -299,32 +299,36 @@ Personal automation project designed to connect GitHub Projects workflows with C
 <br>
 
 
-<h3>🗃️ El Cruce POS — Database Migration</h3>
+<h3>🗃️ El Cruce POS — Technical Collaboration</h3>
 
 <blockquote>
-Technical collaboration focused on migrating a POS database architecture from SQLite to MySQL.
+Technical collaboration on the evolution of a POS system, with a primary focus on database migration from SQLite to MySQL, relational database design, software architecture and technical review of project changes.
 </blockquote>
 
-<strong>Technologies</strong>
+<strong>Technologies & Tools</strong>
 
 <p>
 <code>Python</code> •
 <code>SQLite</code> •
 <code>MySQL</code> •
-<code>Git</code>
+<code>MySQL Workbench</code> •
+<code>Git</code> •
+<code>GitHub</code>
 </p>
 
 <strong>Technical focus</strong>
 
 <ul>
-  <li>Database migration</li>
-  <li>Relational integrity</li>
-  <li>Transactions</li>
-  <li>Database connectivity</li>
-  <li>MySQL architecture</li>
+  <li>SQLite to MySQL database migration</li>
+  <li>Relational database design and integrity</li>
+  <li>Database connectivity and MySQL integration</li>
+  <li>Software architecture and project organization</li>
+  <li>Code and task review</li>
+  <li>Functional testing and technical QA</li>
 </ul>
 
 <p>🚧 <strong>Status:</strong> In development</p>
+
 
 
 <br>
