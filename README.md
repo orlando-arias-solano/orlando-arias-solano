@@ -18,10 +18,10 @@ html
     alt="Typing animation"
   />
 
-
   <p>
-    <strong>Systems Engineering Student • Costa Rica 🇨🇷</strong>
+    <strong>Computer Engineering Student • Costa Rica 🇨🇷</strong>
   </p>
+
   <p>
     Exploring the intersection of
     <strong>Data, Databases, IT Support and Infrastructure</strong>
@@ -43,7 +43,7 @@ html
 │  $ whoami                                                      │
 │                                                                │
 │  Orlando Arias Solano                                          │
-│  Systems Engineering Student                                   │
+│  Computer Engineering Student                                  │
 │                                                                │
 │  $ interests --list                                            │
 │                                                                │
@@ -67,7 +67,7 @@ html
 <div align="center">
 
 <p>
-I'm a <strong>Systems Engineering student at UNED</strong> in Costa Rica,
+I'm a <strong>Computer Engineering student at UNED</strong> in Costa Rica,
 building my professional profile across two complementary areas:
 <strong>Data & Databases</strong> and
 <strong>IT Support & Infrastructure</strong>.
@@ -330,7 +330,6 @@ Technical collaboration on the evolution of a POS system, with a primary focus o
 <p>🚧 <strong>Status:</strong> In development</p>
 
 
-
 <br>
 
 
@@ -401,7 +400,7 @@ IT Support • Help Desk • Technical Support • Systems • Networking
 
 <td align="center" width="180">
 
-<a href="https://www.linkedin.com/in/orlando-arias-solano-a5366a305">
+<a href="https://www.linkedin.com/in/orlando-arias-solano">
   <img
     src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"
     alt="LinkedIn"
@@ -464,4 +463,3 @@ IT Support • Help Desk • Technical Support • Systems • Networking
 />
 
 </div>
-```
